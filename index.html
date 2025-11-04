@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jane Doe — Minimalist Artist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jane Doe is a minimalist artist creating serene, impactful visual experiences.">
+  <!-- Open Graph / iMessage meta tags -->
+  <meta property="og:title" content="Jane Doe — Minimalist Artist"/>
+  <meta property="og:description" content="Minimal art, maximum impact. Explore the portfolio of Jane Doe, minimalist artist."/>
+  <meta property="og:image" content="https://yourdomain.com/preview.jpg"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://yourdomain.com/"/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Jane Doe — Minimalist Artist"/>
+  <meta name="twitter:description" content="Minimal art, maximum impact. Explore the portfolio of Jane Doe, minimalist artist."/>
+  <meta name="twitter:image" content="https://yourdomain.com/preview.jpg"/>
+
+  <link rel="icon" href="https://yourdomain.com/favicon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #fafbfc;
+      color: #1a1a1a;
+      font-family: 'Inter', Arial, sans-serif;
+      letter-spacing: 0.01em;
+      margin: 0;
+    }
+    .artwork {
+      max-width: 400px;
+      width: 80vw;
+      aspect-ratio: 1 / 1;
+      border-radius: 1rem;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 16px rgba(70,70,90,0.04);
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .artwork img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .artist-name {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      text-align: center;
+    }
+    .desc {
+      font-size: 1.07rem;
+      color: #555;
+      letter-spacing: 0.01em;
+      margin-bottom: 2rem;
+      text-align: center;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .links {
+      display: flex;
+      gap: 1.1rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    .links a {
+      color: #1a1a1a;
+      text-decoration: none;
+      font-size: 1.05rem;
+      border-bottom: 1.5px solid #c1c1c1;
+      transition: border 0.2s, color 0.2s;
+    }
+    .links a:hover, .links a:focus {
+      color: #2778c4;
+      border-bottom: 2px solid #2778c4;
+    }
+    footer {
+      font-size: .93rem;
+      color: #b1b1b1;
+      margin-top: auto;
+      margin-bottom: 2rem;
+      letter-spacing: 0.01em;
+    }
+    @media (max-width: 480px) {
+      .artwork {
+        max-width: 96vw;
+        border-radius: .7rem;
+      }
+      .artist-name {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="artwork" aria-label="Featured Artwork">
+      <img 
+        src="https://yourdomain.com/artwork.jpg" 
+        alt="Minimalist abstract composition by Jane Doe, soft neutral tones" 
+        width="400" height="400"
+        loading="lazy"
+      />
+    </div>
+    <div class="artist-name">Jack Tones</div>
+    <p class="desc">Colors sine waves.</p>
+    <div class="links">
+      <a href="https://instagram.com/janedoe" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+      <a href="mailto:hello@janedoe.com" aria-label="Email">Email</a>
+    </div>
+  </main>
+  <footer>
+    © Jack Tones &middot; All rights reserved
+  </footer>
+</body>
+</html>
